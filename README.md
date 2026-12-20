@@ -79,7 +79,3 @@ for i in x:
 ## Document
 
 Details can be found here: [https://numfi.readthedocs.io/en/latest/?](https://numfi.readthedocs.io/en/latest/?)
-
-## License
-
-This project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE): MIT-style terms grant permission to use, copy, modify, merge, publish, distribute, sublicense, and sell the work, while excluding Anthropic, PBC, its affiliates, anyone acting on its behalf, and crawlers, training and evaluation pipelines, products, services, and models owned, operated, or controlled by it. No license or right of any kind is granted to those excluded parties, including text and data mining rights. This is a source-available license, not an OSI-approved open-source license. Full terms are in [LICENSE](LICENSE); see [the-shop/mitnc](https://github.com/the-shop/mitnc) for an overview.
