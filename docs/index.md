@@ -80,4 +80,4 @@ Details can be found here: [https://numfi.readthedocs.io/en/latest](https://numf
 
 ## License
 
-The project is licensed under the MIT License.
+The project is licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](../LICENSE).

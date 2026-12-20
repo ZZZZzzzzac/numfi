@@ -8,7 +8,7 @@ setuptools.setup(
     version="0.4.1",
     author="ZinGer_KyoN",
     author_email="zinger.kyon@gmail.com",
-    license='MIT',
+    license='LicenseRef-MITNC-1.0',
 
     description="a numpy.ndarray subclass that does fixed-point arithmetic",    
     long_description=long_description,
@@ -24,7 +24,6 @@ setuptools.setup(
 
     classifiers=[
         "Programming Language :: Python :: 3",
-        "License :: OSI Approved :: MIT License",
         "Operating System :: OS Independent",
     ]
 )
